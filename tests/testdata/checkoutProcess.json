@@ -1,0 +1,9 @@
+{
+  "billingAddress": {
+    "country": "United States",
+    "city": "New York",
+    "address1": "123 Main St",
+    "zip": "10001",
+    "phone": "1234567890"
+  }
+}

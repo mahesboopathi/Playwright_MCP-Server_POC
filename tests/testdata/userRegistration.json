@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "gender": "male",
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "testuser2@example.com",
+    "password": "Password123!",
+    "confirmPassword": "Password123!"
+  }
+}
